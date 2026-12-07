@@ -1,0 +1,5 @@
+# This repository is PUBLIC. Only these files are ever committed; installers are
+# attached to GitHub Releases, and keys or source code must never end up here.
+*
+!.gitignore
+!README.md
